@@ -150,3 +150,20 @@ ul.names{margin-top:50px;gap:8px}
 .hexes{height:166px}
 }
 .tech .words{grid-row:1/3;align-self:center}
+/* the carbon page */
+.cn{background:#fff;color:#1d2b33;padding:36px 16px 40px;font-size:18px;line-height:1.55}
+.cn>*{max-width:960px;margin-left:auto;margin-right:auto}
+.cn>p{margin-top:14px}
+.cnb{display:flex;justify-content:center;gap:24px}.cnb img{width:150px;height:auto}
+.cn h1{font-size:36px;line-height:1.2;margin-top:20px;text-align:center}
+.cn h2{text-shadow:none;font-size:26px;margin-top:36px}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:16px}
+.cards section{border:1px solid #c9d6d2;border-radius:12px;padding:18px;display:flex;flex-direction:column;gap:6px}
+.cards .who{font-weight:600}.cards .cost{font-size:30px;font-weight:800;color:#0b6b45}
+.cards a,.send{display:inline-block;background:#0b6b45;color:#fff;font-weight:600;text-decoration:none;text-align:center;padding:11px 16px;border-radius:22px}
+.cards a{margin-top:auto}
+.cn table{width:100%;border-collapse:collapse;margin-top:12px}
+.cn td,.cn th{padding:9px 6px;border-bottom:1px solid #d5dfdc;text-align:left}
+.cn td:last-child,.cn th:last-child{text-align:right;white-space:nowrap}
+.sum td{font-weight:800}.note{font-size:15px;color:#52626a}
+@media (max-width:760px){.cards{grid-template-columns:1fr}.cn{font-size:17px}.cn h1{font-size:28px}.cnb img{width:110px}}
