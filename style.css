@@ -107,3 +107,24 @@ ul.names{margin-top:50px;gap:8px}
 .names a{font-size:15.5px}
 .free{font-size:16px}
 }
+
+/* project slices: 1160 x 345, the image size on mysticallandscapes.com */
+.projects main{max-width:1192px;margin:auto;padding:40px 16px;display:grid;gap:36px}
+.projects .band{min-height:345px;border-bottom:5px solid #d9a93a;overflow:hidden}
+.projects .band::after{display:none}
+.projects .in{padding:20px 40px;grid-template-columns:230px 1fr;column-gap:48px}
+.projects .pic img{height:285px}
+.projects .media .pic img{height:auto;width:230px}
+.projects h2{font-size:42px}
+.projects .words p{font-size:21px}
+@media (max-width:760px){
+.projects main{padding:16px 0;gap:16px}
+.projects .band{min-height:250px}
+.projects .in{grid-template-columns:112px 1fr;column-gap:16px;padding:18px 16px}
+.projects .pic img,.projects .media .pic img{height:auto;width:112px}
+.projects h2{font-size:25px}
+.projects .words p{font-size:16.5px}
+.projects .earth .words{grid-column:1/3;padding-left:128px}
+.projects .earth .pic{display:none}
+}
+@media (max-width:760px){.name{font-size:min(6.6vw,46px)}}
