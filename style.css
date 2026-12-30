@@ -160,10 +160,12 @@ ul.names{margin-top:50px;gap:8px}
 .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:16px}
 .cards section{border:1px solid #c9d6d2;border-radius:12px;padding:18px;display:flex;flex-direction:column;gap:6px}
 .cards .who{font-weight:600}.cards .cost{font-size:30px;font-weight:800;color:#0b6b45}
-.cards a,.send{display:inline-block;background:#0b6b45;color:#fff;font-weight:600;text-decoration:none;text-align:center;padding:11px 16px;border-radius:22px}
-.cards a{margin-top:auto}
+.cards .btn,.send{display:inline-block;background:#0b6b45;color:#fff;font-weight:600;text-decoration:none;text-align:center;padding:11px 16px;border-radius:22px}
+.cards .btn{margin-top:auto}
+.scroll{overflow-x:auto}
+.cn .scroll td:not(:first-child),.cn .scroll th:not(:first-child){text-align:right}
 .cn table{width:100%;border-collapse:collapse;margin-top:12px}
 .cn td,.cn th{padding:9px 6px;border-bottom:1px solid #d5dfdc;text-align:left}
 .cn td:last-child,.cn th:last-child{text-align:right;white-space:nowrap}
 .sum td{font-weight:800}.note{font-size:15px;color:#52626a}
-@media (max-width:760px){.cards{grid-template-columns:1fr}.cn{font-size:17px}.cn h1{font-size:28px}.cnb img{width:110px}}
+@media (max-width:760px){.scroll table{font-size:14px}.cn .scroll td,.cn .scroll th{padding:8px 3px}.cards{grid-template-columns:1fr}.cn{font-size:17px}.cn h1{font-size:28px}.cnb img{width:110px}}
